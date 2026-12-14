@@ -1,0 +1,6 @@
+venv/
+mysql_data/
+postgres_data/
+*.log
+__pycache__/
+.DS_Store

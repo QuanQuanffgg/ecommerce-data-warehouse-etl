@@ -1,0 +1,23 @@
+services:
+  source_mysql:
+    image: mysql:8.0
+    container_name: ecom_mysql_source
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: ecommerce_oltp
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mysql_data:/var/lib/mysql
+
+  warehouse_postgres:
+    image: postgres:16
+    container_name: ecom_postgres_dwh
+    environment:
+      POSTGRES_USER: dwh_admin
+      POSTGRES_PASSWORD: dwhpassword
+      POSTGRES_DB: ecommerce_dwh
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgres_data:/var/lib/postgresql/data

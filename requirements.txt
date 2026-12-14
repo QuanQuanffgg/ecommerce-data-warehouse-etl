@@ -1,0 +1,10 @@
+numpy==2.0.2
+pandas==2.3.3
+psycopg2-binary==2.9.12
+PyMySQL==1.2.4
+python-dateutil==3.0.0
+pytz==2026.6
+six==1.17.0
+SQLAlchemy==2.0.59
+typing_extensions==4.16.0
+tzdata==2026.6
